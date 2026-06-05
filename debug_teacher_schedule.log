@@ -1,0 +1,1062 @@
+2026-05-21 12:30:09 | Teacher ID: 2 | Date: 2026-05-18
+{
+    "teacher_id": "2",
+    "date": "2026-05-18",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_2",
+            "discipline": "экономика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:30:09 | Teacher ID: 2 | Date: 2026-05-19
+{
+    "teacher_id": "2",
+    "date": "2026-05-19",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_2",
+            "discipline": "экономика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:30:09 | Teacher ID: 2 | Date: 2026-05-20
+{
+    "teacher_id": "2",
+    "date": "2026-05-20",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_2",
+            "discipline": "экономика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:30:09 | Teacher ID: 2 | Date: 2026-05-21
+{
+    "teacher_id": "2",
+    "date": "2026-05-21",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_2",
+            "discipline": "экономика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:30:09 | Teacher ID: 2 | Date: 2026-05-22
+{
+    "teacher_id": "2",
+    "date": "2026-05-22",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_2",
+            "discipline": "экономика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:30:09 | Teacher ID: 2 | Date: 2026-05-23
+{
+    "teacher_id": "2",
+    "date": "2026-05-23",
+    "my_schedule_count": 1,
+    "replacements_found_count": 1,
+    "result_count": 2,
+    "debug_keys": [
+        {
+            "slot_key": "1_6_5",
+            "new_teacher_id": "2",
+            "is_current_teacher": true
+        }
+    ],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_2",
+            "discipline": "экономика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:10 | Teacher ID: 3 | Date: 2026-05-18
+{
+    "teacher_id": "3",
+    "date": "2026-05-18",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_1",
+            "discipline": "математика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:10 | Teacher ID: 3 | Date: 2026-05-19
+{
+    "teacher_id": "3",
+    "date": "2026-05-19",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_1",
+            "discipline": "математика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:10 | Teacher ID: 3 | Date: 2026-05-20
+{
+    "teacher_id": "3",
+    "date": "2026-05-20",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_1",
+            "discipline": "математика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:10 | Teacher ID: 3 | Date: 2026-05-21
+{
+    "teacher_id": "3",
+    "date": "2026-05-21",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_1",
+            "discipline": "математика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:10 | Teacher ID: 3 | Date: 2026-05-22
+{
+    "teacher_id": "3",
+    "date": "2026-05-22",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_1",
+            "discipline": "математика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:10 | Teacher ID: 3 | Date: 2026-05-23
+{
+    "teacher_id": "3",
+    "date": "2026-05-23",
+    "my_schedule_count": 1,
+    "replacements_found_count": 1,
+    "result_count": 2,
+    "debug_keys": [
+        {
+            "slot_key": "1_6_5",
+            "new_teacher_id": "3",
+            "is_current_teacher": true
+        }
+    ],
+    "schedule_items": [
+        {
+            "slot_key": "1_1_1",
+            "discipline": "математика",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:24 | Teacher ID: 4 | Date: 2026-05-18
+{
+    "teacher_id": "4",
+    "date": "2026-05-18",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:24 | Teacher ID: 4 | Date: 2026-05-19
+{
+    "teacher_id": "4",
+    "date": "2026-05-19",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:24 | Teacher ID: 4 | Date: 2026-05-20
+{
+    "teacher_id": "4",
+    "date": "2026-05-20",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:24 | Teacher ID: 4 | Date: 2026-05-21
+{
+    "teacher_id": "4",
+    "date": "2026-05-21",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:24 | Teacher ID: 4 | Date: 2026-05-22
+{
+    "teacher_id": "4",
+    "date": "2026-05-22",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:32:24 | Teacher ID: 4 | Date: 2026-05-23
+{
+    "teacher_id": "4",
+    "date": "2026-05-23",
+    "my_schedule_count": 1,
+    "replacements_found_count": 1,
+    "result_count": 0,
+    "debug_keys": [
+        {
+            "slot_key": "1_6_5",
+            "new_teacher_id": "3",
+            "is_current_teacher": false
+        }
+    ],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": true,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": false
+        }
+    ]
+}
+
+2026-05-21 12:34:14 | Teacher ID: 4 | Date: 2026-05-11
+{
+    "teacher_id": "4",
+    "date": "2026-05-11",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:14 | Teacher ID: 4 | Date: 2026-05-12
+{
+    "teacher_id": "4",
+    "date": "2026-05-12",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:14 | Teacher ID: 4 | Date: 2026-05-13
+{
+    "teacher_id": "4",
+    "date": "2026-05-13",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:14 | Teacher ID: 4 | Date: 2026-05-14
+{
+    "teacher_id": "4",
+    "date": "2026-05-14",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:14 | Teacher ID: 4 | Date: 2026-05-15
+{
+    "teacher_id": "4",
+    "date": "2026-05-15",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:14 | Teacher ID: 4 | Date: 2026-05-16
+{
+    "teacher_id": "4",
+    "date": "2026-05-16",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-18
+{
+    "teacher_id": "4",
+    "date": "2026-05-18",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-19
+{
+    "teacher_id": "4",
+    "date": "2026-05-19",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-20
+{
+    "teacher_id": "4",
+    "date": "2026-05-20",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-21
+{
+    "teacher_id": "4",
+    "date": "2026-05-21",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-22
+{
+    "teacher_id": "4",
+    "date": "2026-05-22",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-23
+{
+    "teacher_id": "4",
+    "date": "2026-05-23",
+    "my_schedule_count": 1,
+    "replacements_found_count": 1,
+    "result_count": 0,
+    "debug_keys": [
+        {
+            "slot_key": "1_6_5",
+            "new_teacher_id": "3",
+            "is_current_teacher": false
+        }
+    ],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": true,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": false
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-25
+{
+    "teacher_id": "4",
+    "date": "2026-05-25",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-26
+{
+    "teacher_id": "4",
+    "date": "2026-05-26",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-27
+{
+    "teacher_id": "4",
+    "date": "2026-05-27",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-28
+{
+    "teacher_id": "4",
+    "date": "2026-05-28",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-29
+{
+    "teacher_id": "4",
+    "date": "2026-05-29",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:15 | Teacher ID: 4 | Date: 2026-05-30
+{
+    "teacher_id": "4",
+    "date": "2026-05-30",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:16 | Teacher ID: 4 | Date: 2026-05-18
+{
+    "teacher_id": "4",
+    "date": "2026-05-18",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:16 | Teacher ID: 4 | Date: 2026-05-19
+{
+    "teacher_id": "4",
+    "date": "2026-05-19",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:16 | Teacher ID: 4 | Date: 2026-05-20
+{
+    "teacher_id": "4",
+    "date": "2026-05-20",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:16 | Teacher ID: 4 | Date: 2026-05-21
+{
+    "teacher_id": "4",
+    "date": "2026-05-21",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:16 | Teacher ID: 4 | Date: 2026-05-22
+{
+    "teacher_id": "4",
+    "date": "2026-05-22",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:34:16 | Teacher ID: 4 | Date: 2026-05-23
+{
+    "teacher_id": "4",
+    "date": "2026-05-23",
+    "my_schedule_count": 1,
+    "replacements_found_count": 1,
+    "result_count": 0,
+    "debug_keys": [
+        {
+            "slot_key": "1_6_5",
+            "new_teacher_id": "3",
+            "is_current_teacher": false
+        }
+    ],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": true,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": false
+        }
+    ]
+}
+
+2026-05-21 12:36:03 | Teacher ID: 4 | Date: 2026-05-18
+{
+    "teacher_id": "4",
+    "date": "2026-05-18",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:36:03 | Teacher ID: 4 | Date: 2026-05-19
+{
+    "teacher_id": "4",
+    "date": "2026-05-19",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:36:03 | Teacher ID: 4 | Date: 2026-05-20
+{
+    "teacher_id": "4",
+    "date": "2026-05-20",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:36:03 | Teacher ID: 4 | Date: 2026-05-21
+{
+    "teacher_id": "4",
+    "date": "2026-05-21",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:36:03 | Teacher ID: 4 | Date: 2026-05-22
+{
+    "teacher_id": "4",
+    "date": "2026-05-22",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:36:03 | Teacher ID: 4 | Date: 2026-05-23
+{
+    "teacher_id": "4",
+    "date": "2026-05-23",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:37:10 | Teacher ID: 4 | Date: 2026-05-18
+{
+    "teacher_id": "4",
+    "date": "2026-05-18",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:37:10 | Teacher ID: 4 | Date: 2026-05-19
+{
+    "teacher_id": "4",
+    "date": "2026-05-19",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:37:10 | Teacher ID: 4 | Date: 2026-05-20
+{
+    "teacher_id": "4",
+    "date": "2026-05-20",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:37:10 | Teacher ID: 4 | Date: 2026-05-21
+{
+    "teacher_id": "4",
+    "date": "2026-05-21",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:37:10 | Teacher ID: 4 | Date: 2026-05-22
+{
+    "teacher_id": "4",
+    "date": "2026-05-22",
+    "my_schedule_count": 1,
+    "replacements_found_count": 0,
+    "result_count": 1,
+    "debug_keys": [],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": false,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": true
+        }
+    ]
+}
+
+2026-05-21 12:37:10 | Teacher ID: 4 | Date: 2026-05-23
+{
+    "teacher_id": "4",
+    "date": "2026-05-23",
+    "my_schedule_count": 1,
+    "replacements_found_count": 1,
+    "result_count": 0,
+    "debug_keys": [
+        {
+            "slot_key": "1_6_5",
+            "new_teacher_id": "2",
+            "is_current_teacher": false
+        }
+    ],
+    "schedule_items": [
+        {
+            "slot_key": "1_6_5",
+            "discipline": "Экология",
+            "in_replacement_map": true,
+            "is_new_teacher_in_replacement": false,
+            "added_to_result": false
+        }
+    ]
+}
+

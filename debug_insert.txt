@@ -1,0 +1,720 @@
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 3,
+        "lesson_number": 3,
+        "replacement_date": "2026-05-20",
+        "discipline_id": "1",
+        "teacher_id": "2",
+        "room": "101",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 2,
+        "lesson_number": 3,
+        "replacement_date": "2026-05-19",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "9",
+        "teacher_id": "5",
+        "room": "104",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 2,
+        "lesson_number": 3,
+        "replacement_date": "2026-05-19",
+        "discipline_id": "9",
+        "teacher_id": "5",
+        "room": "104",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "1",
+        "teacher_id": "2",
+        "room": "101",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 2,
+        "lesson_number": 3,
+        "replacement_date": "2026-05-19",
+        "discipline_id": "2",
+        "teacher_id": "3",
+        "room": "102",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "2",
+        "teacher_id": "3",
+        "room": "102",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 2,
+        "lesson_number": 3,
+        "replacement_date": "2026-05-19",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 6,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-23",
+        "discipline_id": "1",
+        "teacher_id": "2",
+        "room": "101",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 6,
+        "lesson_number": 2,
+        "replacement_date": "2026-05-23",
+        "discipline_id": "1",
+        "teacher_id": "2",
+        "room": "101",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 6,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-23",
+        "discipline_id": "4",
+        "teacher_id": "5",
+        "room": "104",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 6,
+        "lesson_number": 2,
+        "replacement_date": "2026-05-23",
+        "discipline_id": "4",
+        "teacher_id": "5",
+        "room": "104",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 3,
+        "lesson_number": 3,
+        "replacement_date": "2026-05-20",
+        "discipline_id": "9",
+        "teacher_id": "5",
+        "room": "104",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "2",
+        "teacher_id": "3",
+        "room": "222",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 2,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "2",
+        "teacher_id": "3",
+        "room": "222",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "2",
+        "teacher_id": "3",
+        "room": "333",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 2,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "1",
+        "teacher_id": "2",
+        "room": "666",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "2",
+        "teacher_id": "3",
+        "room": "222",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 6,
+        "lesson_number": 5,
+        "replacement_date": "2026-05-23",
+        "discipline_id": "1",
+        "teacher_id": "2",
+        "room": "111",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 6,
+        "lesson_number": 5,
+        "replacement_date": "2026-05-23",
+        "discipline_id": "2",
+        "teacher_id": "3",
+        "room": "222",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 6,
+        "lesson_number": 5,
+        "replacement_date": "2026-05-23",
+        "discipline_id": "1",
+        "teacher_id": "2",
+        "room": "111",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 6,
+        "lesson_number": 5,
+        "replacement_date": "2026-05-23",
+        "discipline_id": "4",
+        "teacher_id": "5",
+        "room": "444",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 2,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "4",
+        "teacher_id": "5",
+        "room": "444",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "4",
+        "teacher_id": "5",
+        "room": "444",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "2",
+        "teacher_id": "3",
+        "room": "102",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 2,
+        "lesson_number": 3,
+        "replacement_date": "2026-05-19",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-05-18",
+        "discipline_id": "2",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
+{
+    "SQL": "INSERT INTO schedule_replacements ...",
+    "Values": {
+        "group_id": 1,
+        "day_of_week": 1,
+        "lesson_number": 1,
+        "replacement_date": "2026-06-01",
+        "discipline_id": "10",
+        "teacher_id": "7",
+        "room": "106",
+        "reason": "",
+        "old_teacher_id": null
+    },
+    "PDO_Error": [
+        "00000",
+        null,
+        null
+    ]
+}
+
