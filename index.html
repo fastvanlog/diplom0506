@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал | Вход</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+    <div class="login-container">
+        <div class="login-card">
+            <h1>📚 Электронный журнал</h1>
+            <h3>Вход в систему</h3>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <label>Логин</label>
+                    <input type="text" id="username" placeholder="Введите логин" required autocomplete="off">
+                </div>
+                
+                <div class="input-group">
+                    <label>Пароль</label>
+                    <input type="password" id="password" placeholder="Введите пароль" required>
+                </div>
+                
+                <button type="submit" class="btn-login">Войти</button>
+                <div id="loginError" class="error-message" style="display:none;"></div>
+            </form>
+            
+            
+    
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const username = document.getElementById('username').value.trim();
+            const password = document.getElementById('password').value.trim();
+            const errorDiv = document.getElementById('loginError');
+            
+            if (!username || !password) {
+                errorDiv.textContent = 'Заполните все поля';
+                errorDiv.style.display = 'block';
+                return;
+            }
+            
+            errorDiv.style.display = 'none';
+            
+            try {
+                console.log('Отправка запроса...', { username, password });
+                
+                const response = await fetch('api/auth.php', {
+                    method: 'POST',
+                    headers: { 
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify({ username, password })
+                });
+                
+                console.log('Ответ получен, статус:', response.status);
+                const data = await response.json();
+                console.log('Данные:', data);
+                
+                if (data.success) {
+                    window.location.href = 'dashboard.html';
+                } else {
+                    errorDiv.textContent = data.error || 'Ошибка входа';
+                    errorDiv.style.display = 'block';
+                }
+            } catch (error) {
+                console.error('Ошибка:', error);
+                errorDiv.textContent = 'Ошибка соединения с сервером. Проверьте, запущен ли сервер.';
+                errorDiv.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>
